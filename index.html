@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Veille Technologique - Dataset</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:'Inter',sans-serif;
+background:linear-gradient(135deg,#0f172a,#1e293b);
+color:#f1f5f9;
+line-height:1.7;
+}
+
+header{
+padding:80px 20px;
+text-align:center;
+}
+
+header h1{
+font-size:2.7rem;
+font-weight:700;
+background:linear-gradient(90deg,#38bdf8,#818cf8);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+
+header p{
+margin-top:15px;
+color:#cbd5f5;
+font-size:1.1rem;
+}
+
+.container{
+width:90%;
+max-width:1100px;
+margin:auto;
+padding-bottom:60px;
+}
+
+.card{
+background:rgba(255,255,255,0.05);
+backdrop-filter:blur(15px);
+border:1px solid rgba(255,255,255,0.1);
+border-radius:20px;
+padding:35px;
+margin-bottom:40px;
+transition:0.4s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+box-shadow:0 15px 40px rgba(0,0,0,0.4);
+}
+
+.card h2{
+margin-bottom:15px;
+font-size:1.6rem;
+color:#38bdf8;
+}
+
+ul{
+margin-left:20px;
+margin-top:10px;
+}
+
+li{
+margin-bottom:8px;
+}
+
+footer{
+text-align:center;
+padding:30px;
+color:#94a3b8;
+font-size:0.9rem;
+}
+
+@media(max-width:768px){
+
+header h1{
+font-size:2rem;
+}
+
+.card{
+padding:25px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>Veille Technologique</h1>
+<p>Collecte, Nettoyage et Analyse de Données (Datasets)</p>
+
+</header>
+
+<div class="container">
+
+<div class="card">
+
+<h2>Introduction</h2>
+
+<p>
+Avec l’essor du numérique, les applications web et mobiles produisent aujourd’hui une grande quantité de données. 
+Ces données peuvent provenir des utilisateurs, des capteurs, des interactions avec une plateforme ou encore d’API externes. 
+Pour exploiter ces informations de manière efficace, il est nécessaire de suivre plusieurs étapes fondamentales : 
+la collecte des données, leur nettoyage et leur analyse.
+</p>
+
+<p>
+Ces différentes étapes permettent de transformer des données brutes en informations utiles afin d’améliorer les applications 
+et comprendre le comportement des utilisateurs.
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>1. Qu’est-ce qu’un Dataset ?</h2>
+
+<p>
+Un dataset, ou jeu de données, est un ensemble structuré de données utilisé pour l’analyse, la recherche 
+ou le développement d’applications informatiques.
+</p>
+
+<p>
+Un dataset est généralement organisé sous forme de tableau dans lequel chaque ligne représente une observation 
+ou un enregistrement et chaque colonne représente une information ou une caractéristique appelée variable ou feature.
+</p>
+
+<p>
+Les datasets peuvent être stockés sous différents formats selon les technologies utilisées :
+</p>
+
+<ul>
+<li>Bases de données relationnelles (SQL)</li>
+<li>Bases de données NoSQL</li>
+<li>Fichiers CSV</li>
+<li>Fichiers JSON</li>
+<li>Data warehouses ou data lakes</li>
+</ul>
+
+<p>
+Dans les technologies modernes, les datasets sont essentiels car ils permettent de collecter, organiser et exploiter 
+les données générées par les utilisateurs, les systèmes informatiques ou les capteurs.
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>2. La collecte de données</h2>
+
+<p>
+La collecte de données consiste à récupérer des informations provenant de différentes sources afin de constituer 
+un dataset exploitable.
+</p>
+
+<p>
+Dans les applications web et mobiles, les données peuvent être collectées de plusieurs façons :
+</p>
+
+<ul>
+<li>Les formulaires utilisateurs (inscription, recherche, commentaires)</li>
+<li>Les interactions dans l’application (clics, temps passé, navigation)</li>
+<li>Les API externes (météo, finance, réseaux sociaux)</li>
+<li>Les capteurs des appareils mobiles (GPS, caméra, accéléromètre)</li>
+</ul>
+
+<p>
+Pour un développeur, la collecte de données implique souvent la mise en place d’API backend, de systèmes de stockage 
+dans une base de données ou de pipelines de données capables de gérer de grands volumes d’informations.
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>3. Le nettoyage des données</h2>
+
+<p>
+Le nettoyage des données, appelé data cleaning, est une étape essentielle dans le traitement des datasets. 
+Les données collectées contiennent souvent des erreurs, des valeurs manquantes, des doublons ou des formats incohérents.
+</p>
+
+<p>
+Avant toute analyse, il est donc nécessaire de :
+</p>
+
+<ul>
+<li>Supprimer les doublons</li>
+<li>Corriger les valeurs incorrectes</li>
+<li>Gérer les données manquantes</li>
+<li>Uniformiser les formats (dates, unités, textes)</li>
+</ul>
+
+<p>
+La qualité de l’analyse dépend directement de la qualité des données utilisées. Des données incorrectes 
+peuvent conduire à des analyses fausses ou à de mauvaises décisions.
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>4. L’analyse des données</h2>
+
+<p>
+Une fois les données collectées et nettoyées, elles peuvent être analysées afin d’extraire des informations utiles.
+</p>
+
+<p>
+L’analyse des données permet notamment de :
+</p>
+
+<ul>
+<li>Comprendre le comportement des utilisateurs</li>
+<li>Identifier des tendances</li>
+<li>Améliorer l’expérience utilisateur</li>
+<li>Optimiser les performances d’une application</li>
+</ul>
+
+<p>
+Dans les applications web et mobiles, les résultats de l’analyse sont souvent présentés sous forme 
+de tableaux de bord, graphiques ou statistiques.
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>5. Lien avec les technologies Web et Mobile</h2>
+
+<p>
+Dans une architecture moderne, la gestion des datasets s’intègre dans plusieurs couches technologiques.
+Les applications web ou mobiles collectent les données via le frontend puis les envoient vers le backend grâce à des API.
+</p>
+
+<p>
+Le backend stocke ensuite ces informations dans des bases de données avant de les traiter ou de les analyser.
+</p>
+
+<p>
+Les résultats de l’analyse peuvent ensuite être réutilisés dans l’application afin de :
+</p>
+
+<ul>
+<li>Personnaliser le contenu</li>
+<li>Recommander des produits</li>
+<li>Améliorer la navigation</li>
+<li>Alimenter des systèmes d’intelligence artificielle</li>
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>Conclusion</h2>
+
+<p>
+La gestion des datasets est aujourd’hui un élément central dans le développement des applications modernes.
+Un dataset représente un ensemble structuré de données qui permet d’analyser et de comprendre différents phénomènes.
+</p>
+
+<p>
+Pour exploiter ces données efficacement, il est nécessaire de suivre trois étapes principales :
+</p>
+
+<ul>
+<li>La collecte des données</li>
+<li>Le nettoyage des données</li>
+<li>L’analyse des données</li>
+</ul>
+
+<p>
+Pour un développeur web ou mobile, comprendre ces processus est essentiel afin de concevoir des applications
+intelligentes, performantes et capables d’évoluer grâce aux données générées par leurs utilisateurs.
+</p>
+
+</div>
+
+</div>
+
+<footer>
+Veille Technologique — Data & Applications Web & Mobile
+</footer>
+
+</body>
+</html>
